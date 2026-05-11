@@ -16,6 +16,14 @@ function Navbar() {
         Progress
       </Link>
 
+      <Link to="/nutrition">
+        Nutrition
+      </Link>
+
+      <Link to="/profile">
+        Profile
+      </Link>
+
     </div>
 
   );

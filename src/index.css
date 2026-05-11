@@ -6,100 +6,305 @@
 
 body{
     font-family: Arial, Helvetica, sans-serif;
+    background: #0f0f0f;
+    color: white;
 }
 
 /* NAVBAR */
 
 .navbar{
-    background-color: black;
-    padding: 20px;
+    width: 100%;
+    padding: 25px 70px;
     display: flex;
-    gap: 30px;
+    justify-content: center;
+    gap: 50px;
+    background-color: rgba(255,255,255,0.03);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    position: sticky;
+    top: 0;
 }
 
 .navbar a{
     color: white;
     text-decoration: none;
-    font-size: 18px;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.navbar a:hover{
+    color: #00d9ff;
 }
 
 /* HOME */
 
 .home{
-    padding: 50px;
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px;
 }
 
 .home h1{
-    font-size: 50px;
+    font-size: 85px;
+    margin-bottom: 20px;
+    line-height: 1;
 }
 
 .home p{
-    margin-top: 20px;
-    font-size: 20px;
+    font-size: 22px;
+    width: 600px;
+    color: #bdbdbd;
+    line-height: 1.7;
 }
 
 /* WORKOUTS */
 
 .workouts{
-    padding: 50px;
+    padding: 70px;
 }
 
 .workouts h1{
-    font-size: 40px;
-    margin-bottom: 30px;
+    font-size: 55px;
+    margin-bottom: 40px;
 }
 
 .workout-container{
     display: grid;
     grid-template-columns: repeat(3,1fr);
-    gap: 20px;
+    gap: 30px;
 }
 
 .card{
-    border: 1px solid gray;
-    padding: 20px;
-    border-radius: 10px;
+    background: linear-gradient(
+        145deg,
+        #1b1b1b,
+        #111111
+    );
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    padding: 35px;
+    border-radius: 20px;
+
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    border-color: #00d9ff;
 }
 
 .card h2{
-    margin-bottom: 10px;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.card p{
+    color: #a8a8a8;
+    font-size: 18px;
 }
 
 .btn{
-    margin-top: 30px;
-    padding: 15px 25px;
-    background-color: black;
-    color: white;
+    margin-top: 45px;
+    padding: 16px 30px;
     border: none;
-    border-radius: 5px;
+    border-radius: 10px;
+
+    background: #00d9ff;
+    color: black;
+
+    font-size: 17px;
+    font-weight: bold;
+
     cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.05);
 }
 
 /* PROGRESS */
 
 .progress{
-    padding: 50px;
+    padding: 70px;
 }
 
 .progress h1{
-    font-size: 40px;
-    margin-bottom: 30px;
+    font-size: 55px;
+    margin-bottom: 35px;
 }
 
 .progress input{
-    padding: 12px;
+    width: 240px;
+
+    padding: 15px;
+
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+
+    background-color: #1a1a1a;
+    color: white;
+
     margin-right: 15px;
+    margin-bottom: 20px;
+
+    font-size: 16px;
 }
 
 .progress button{
-    padding: 12px 20px;
-    background-color: black;
-    color: white;
+    padding: 15px 25px;
+
     border: none;
+    border-radius: 10px;
+
+    background: #00d9ff;
+    color: black;
+
+    font-weight: bold;
     cursor: pointer;
 }
 
-.progress h2{
-    margin-top: 30px;
-    font-size: 35px;
+.progress-card{
+    margin-top: 40px;
+
+    width: 320px;
+
+    background: linear-gradient(
+        145deg,
+        #1b1b1b,
+        #111111
+    );
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.progress-card h2{
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.progress-card p{
+    font-size: 45px;
+    color: #00d9ff;
+    font-weight: bold;
+}
+
+/* NUTRITION */
+
+.nutrition{
+    padding: 70px;
+}
+
+.nutrition h1{
+    font-size: 55px;
+    margin-bottom: 40px;
+}
+
+.water-box{
+    width: 320px;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    background: linear-gradient(
+        145deg,
+        #1b1b1b,
+        #111111
+    );
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    margin-bottom: 30px;
+}
+
+.water-box h2{
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.water-box p{
+    font-size: 40px;
+    color: #00d9ff;
+    font-weight: bold;
+}
+
+.nutrition button{
+    padding: 15px 25px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #00d9ff;
+    color: black;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+/* PROFILE */
+
+.profile{
+    padding: 70px;
+}
+
+.profile h1{
+    font-size: 55px;
+    margin-bottom: 30px;
+}
+
+.profile p{
+    font-size: 22px;
+    color: #bdbdbd;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+
+.footer{
+    margin-top: 80px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border-top: 1px solid rgba(255,255,255,0.08);
+
+    color: #9e9e9e;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .workout-container{
+        grid-template-columns: 1fr;
+    }
+
+    .home h1{
+        font-size: 55px;
+    }
+
+    .home p{
+        width: 100%;
+    }
+
+    .navbar{
+        flex-wrap: wrap;
+        padding: 25px;
+    }
+
+    .progress input{
+        width: 100%;
+    }
 }

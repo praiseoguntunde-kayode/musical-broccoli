@@ -1,19 +1,10 @@
 function Home() {
-
   return (
-
     <div className="home">
+      <h1>Fitness Tracker</h1>
 
-      <h1>
-        Fitness Tracker
-      </h1>
-
-      <p>
-        Track your workouts and progress.
-      </p>
-
+      <p>Track your workouts and progress.</p>
     </div>
-
   );
 }
 
